@@ -150,7 +150,7 @@ If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, th
     - *No Expansions*
 
   - ### **U**
-    - *No Expansions*
+    - **[UCR](#UCR)**
 
   - ### **V**
     - *No Expansions*
@@ -212,3 +212,31 @@ A majority of these Expansions are maintained by the PlaceholderAPI team and can
 Expansions listed here require the linked resource (plugin) to work properly.
 
 Most of the listed Expansions are NOT made and maintained by the PlaceholderAPI team.
+
+----
+
+- ### **UCR**
+  > papi ecloud UCR
+  
+  Gives you various placeholders for the UCR Roles.
+  
+  ```
+  %ucr_hascustomrole%
+  %ucr_role_id%
+  %ucr_role_name%
+  %ucr_role_nickname%
+  %ucr_role_custominfo%
+  %ucr_role_badgename%
+  %ucr_role_badgecolor%
+  %ucr_role_baserole%
+  %ucr_role_team%
+  %ucr_role_health%
+  %ucr_role_ahp%
+  %ucr_role_stamina%
+  %ucr_role_scp330max%
+  %ucr_role_canescape%
+  %ucr_role_damagemultiplier%
+  %ucr_role_ignorespawn%
+  ```
+
+----
