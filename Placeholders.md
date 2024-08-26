@@ -191,6 +191,14 @@ A majority of these Expansions are maintained by the PlaceholderAPI team and can
   %player_x%
   %player_y%
   %player_z%
+  %player_auth%
+  %player_iswhitelisted%
+  %player_hasremoteadmin%
+  %player_velocity%
+  %player_team%
+  %player_role%
+  %player_leadingteam%
+  %player_iscuffed%
   ```
 
 ----
@@ -204,6 +212,13 @@ A majority of these Expansions are maintained by the PlaceholderAPI team and can
   %server_name%
   %server_ip%
   %server_count%
+  %server_port%
+  %server_version%
+  %server_isverified%
+  %server_tps%
+  %server_maxtps%
+  %server_friendlyfire%
+  %server_iswhitelisted%
   ```
 
 ----
