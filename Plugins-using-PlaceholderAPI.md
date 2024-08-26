@@ -90,6 +90,9 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 
 ----
 ## U
+- **[UCR - UncomplicatedCustomRoles](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomRoles/)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [**[[Link|Placeholders#UCR]]**]
 
 ----
 ## V
