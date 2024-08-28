@@ -126,7 +126,7 @@ If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, th
     - *No Expansions*
 
   - ### **M**
-    - *No Expansions*
+    - **[HintServiceMeow](#MEOW)**
 
   - ### **N**
     - *No Expansions*
@@ -141,7 +141,7 @@ If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, th
     - *No Expansions*
 
   - ### **R**
-    - *No Expansions*
+    - **[RueI](#RUEI)**
 
   - ### **S**
     - *No Expansions*
@@ -252,6 +252,26 @@ Most of the listed Expansions are NOT made and maintained by the PlaceholderAPI 
   %ucr_role_canescape%
   %ucr_role_damagemultiplier%
   %ucr_role_ignorespawn%
+  ```
+
+----
+
+- ### **RUEI**
+  > papi ecloud RueI
+  
+  Gives support to Placeholders for all the Plugin using Ruei.
+  
+  ```
+  ```
+
+----
+
+- ### **MEOW**
+  > papi ecloud Meow
+  
+  Gives support to Placeholders for all the Plugin using Meow.
+  
+  ```
   ```
 
 ----
