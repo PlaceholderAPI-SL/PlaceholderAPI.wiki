@@ -67,6 +67,11 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 ----
 ## M
 
+- **[HintServiceMeow](https://github.com/MeowServer/HintServiceMeow)**
+  - [x] Supports placeholders.
+  - [x] Expansion adds supports to placeholders. [**[[Link|Placeholders#MEOW]]**]
+  - [ ] Provides own placeholders.
+
 ----
 ## N
 
@@ -81,6 +86,11 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 
 ----
 ## R
+
+- **[RueI](https://github.com/LolaLollipop/RueI)**
+  - [x] Supports placeholders.
+  - [x] Expansion adds supports to placeholders. [**[[Link|Placeholders#RUEI]]**]
+  - [ ] Provides own placeholders.
 
 ----
 ## S
