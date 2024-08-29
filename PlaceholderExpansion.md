@@ -34,7 +34,7 @@ Let's quickly break down the different methods you have to implement.
 - #### Author
   This method allows you to set the name of the expansion's author.
 - #### Identifier
-  The identifier is the part in the placeholder that is between the first `%` (Or `{` if bracket placeholders are used) and the first `_`.
+  The identifier is the part in the placeholder that is between the first `%` (Or `{` if bracket placeholders are used) and the first `_`.\n
   Because of that can you not use `%`, `{`, `}` or `_` in your identifier.
 - #### RequiredPlugin
   This is a string, which means the plugin that is needed for it to load. (Set it to null if you are using it inside your Plugin)
