@@ -1,5 +1,5 @@
 ## Overview
-This page will cover how you can create your own [`PlaceholderExpansion`][placeholderexpansion] which you can either [[Upload to the eCloud|Expansion cloud]] or integrate into your own plugin.
+This page will cover how you can create your own `PlaceholderExpansion` which you can either [[Upload to the eCloud|Expansion cloud]] or integrate into your own plugin.
 
 It's worth noting that PlaceholderAPI relies on expansions being installed. PlaceholderAPI only acts as the core replacing utility while the expansions allow other plugins to use any installed placeholder in their own messages.
 You can download Expansions either directly from the eCloud yourself, or download them through the [[download command of PlaceholderAPI|Commands#papi-ecloud-download]].
@@ -34,7 +34,7 @@ Let's quickly break down the different methods you have to implement.
 - #### Author
   This method allows you to set the name of the expansion's author.
 - #### Identifier
-  The identifier is the part in the placeholder that is between the first `%` (Or `{` if bracket placeholders are used) and the first `_`.\n
+  The identifier is the part in the placeholder that is between the first `%` (Or `{` if bracket placeholders are used) and the first `_`.
   Because of that can you not use `%`, `{`, `}` or `_` in your identifier.
 - #### RequiredPlugin
   This is a string, which means the plugin that is needed for it to load. (Set it to null if you are using it inside your Plugin)
