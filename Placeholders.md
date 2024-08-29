@@ -64,6 +64,14 @@ If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, th
   
   - ### **S**
     - **[Server](#server)**
+    - **[Scp0492](#scp0492)**
+    - **[Scp049](#scp049)**
+    - **[Scp079](#scp079)**
+    - **[Scp096](#scp096)**
+    - **[Scp106](#scp106)**
+    - **[Scp173](#scp173)**
+    - **[Scp939](#scp939)**
+    - **[Scp3114](#scp3114)**
   
   - ### **T**
     - *No Expansions*
@@ -211,14 +219,144 @@ A majority of these Expansions are maintained by the PlaceholderAPI team and can
   ```
   %server_name%
   %server_ip%
-  %server_count%
   %server_port%
+  %server_count%
   %server_version%
   %server_isverified%
   %server_tps%
   %server_maxtps%
   %server_friendlyfire%
   %server_iswhitelisted%
+  ```
+
+----
+
+- ### **Scp0492**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp0492_resurrected%
+  %scp0492_isbloodlust%
+  %scp0492_isconsuming%
+  %scp0492_attackcooldown%
+  ```
+
+----
+
+- ### **Scp049**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp049_isresurrecting%
+  %scp049_iscalling%
+  %scp049_zombies%
+  %scp049_callcooldown%
+  %scp049_goodsensecooldown%
+  %scp049_attackcooldown%
+  %scp049_callduration%
+  ```
+
+----
+
+- ### **Scp079**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp079_experience%
+  %scp079_level%
+  %scp079_untilnextlevel%
+  %scp079_energy%
+  %scp079_maxenergy%
+  %scp079_roomlockdowncooldown%
+  %scp079_roomlockdown%
+  %scp079_blackouts%
+  %scp079_maxblackouts%
+  %scp079_blackoutzonecooldown%
+  %scp079_haslostsignal%
+  %scp079_lostsignal%
+  %scp079_energyregeneration%
+  ```
+
+----
+
+- ### **Scp096**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp096_chargecooldown%
+  %scp096_chargeduration%
+  %scp096_enragecooldown%
+  %scp096_enragedtime%
+  %scp096_istryingnottocry%
+  ```
+
+----
+
+- ### **Scp106**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp106_vigor%
+  %scp106_issubmerged%
+  %scp106_sinkholetime%
+  %scp106_capturecooldown%
+  %scp106_damage%
+  %scp106_isstalking%
+  ```
+
+----
+
+- ### **Scp173**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp173_breakingneckcooldown%
+  %scp173_tantrumcooldown%
+  %scp173_isobserved%
+  %scp173_blinkcooldown%
+  %scp173_isbreakingneck%
+  ```
+
+----
+
+- ### **Scp939**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp939_attackcooldown%
+  %scp939_isfocused%
+  %scp939_amnesticcloudcooldown%
+  %scp939_amnesticcloud%
+  %scp939_mimicrycooldown%
+  %scp939_voices%
+  %scp939_ismimicry%
+  ```
+
+----
+
+- ### **Scp3114**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the Role.
+  
+  ```
+  %scp3114_stolenidentity%
+  %scp3114_disguiseduration%
+  %scp3114_disguise%
   ```
 
 ----
