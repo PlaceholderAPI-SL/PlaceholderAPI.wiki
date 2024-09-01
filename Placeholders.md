@@ -42,10 +42,10 @@ If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, th
     - *No Expansions*
   
   - ### **L**
-    - *No Expansions*
+   - **[LocalTime](#LocalTime)**
   
   - ### **M**
-    - *No Expansions*
+    - **[Math](#Math)**
 
   - ### **N**
     - *No Expansions*
@@ -60,7 +60,7 @@ If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, th
     - *No Expansions*
   
   - ### **R**
-    - *No Expansions*
+    - **[RNG](#RNG)**
   
   - ### **S**
     - **[Server](#server)**
@@ -348,15 +348,62 @@ A majority of these Expansions are maintained by the PlaceholderAPI team and can
 
 ----
 
-- ### **Scp3114**
-  > NO DOWNLOAD COMMAND
+- ### **Math**
+  > papi ecloud Math
   
-  Lets you get information about the Role.
+  Lets you make simple or advanced calculations.
   
   ```
-  %scp3114_stolenidentity%
-  %scp3114_disguiseduration%
-  %scp3114_disguise%
+  %math_<expression>%
+  ```
+
+----
+
+- ### **LocalTime**
+  > papi ecloud LocalTime
+  
+  ```
+  %localtime_time%
+  %localtime_time_<Format>%
+  %localtime_timezone%            # Displays information of all the registered Timezone (in Console)
+  %localtime_timezone_<TimeZoneID>%
+  %localtime_timezone_<TimeZoneID>_<Format>%
+  ```
+
+Please read documentation for [Format](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) under Format specifier.
+
+----
+
+- ### **RNG**
+  > papi ecloud RNG
+  
+  Lets you generate random stuff.
+  
+  ```
+  %rng_online%
+  %rng_random%
+  %rng_color%
+  %rng_<minimum>_<maximum>%
+  ```
+
+----
+
+- ### **Server**
+  > NO DOWNLOAD COMMAND
+  
+  Lets you get information about the server.
+  
+  ```
+  %server_name%
+  %server_ip%
+  %server_port%
+  %server_count%
+  %server_version%
+  %server_isverified%
+  %server_tps%
+  %server_maxtps%
+  %server_friendlyfire%
+  %server_iswhitelisted%
   ```
 
 ----
