@@ -42,7 +42,7 @@ If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, th
     - *No Expansions*
   
   - ### **L**
-   - **[LocalTime](#LocalTime)**
+    - **[LocalTime](#LocalTime)**
   
   - ### **M**
     - **[Math](#Math)**
