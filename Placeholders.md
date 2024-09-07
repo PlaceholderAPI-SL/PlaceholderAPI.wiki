@@ -2,6 +2,9 @@ This is a list of all available placeholders.
 A download-command for the extension can be found at the area of the placeholder.  
 If the command itself isn't there and `NO DOWNLOAD COMMAND` instead is shown, then it means, that the plugin actually has the placeholders hard-coded into them and doesn't require a manual download of any expansion.
 
+> [!WARNING]  
+> This page could not be always updated because we are switching to https://papi-website.vercel.app/
+
 > [!NOTE]  
 > We only add and/or update placeholders on request.  
 > We aren't responsible, to keep the placeholders of your plugin(s) up to date.  
