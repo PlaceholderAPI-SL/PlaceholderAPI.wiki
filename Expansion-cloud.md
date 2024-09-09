@@ -26,7 +26,7 @@ If everything is ok will your expansion be approved and will be available on the
 ### Download with PlaceholderAPI
 This is the easiest of both methods since it requires the least amount of effort.  
 Run the following command in-game or in your console to download a specific version:  
-`/papi ecloud download <expansion>
+`/papi ecloud download <expansion>`
 
 ### Download manually
 To download an expansion manually, you first need to have the DLL.  
