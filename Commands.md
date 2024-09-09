@@ -6,7 +6,8 @@ This page shows all commands, including with a detailed description of what ever
   - [`/papi parse <string>`](#papi-parse)
 
 - **[eCloud Commands](#ecloud-commands)**
-  - [`/papi ecloud <expansion>`](#papi-ecloud-download)
+  - [`/papi ecloud forceupdate`](#papi-ecloud-forceupdate)
+  - [`/papi ecloud download <expansion>`](#papi-ecloud-download)
 
 - **[Other Commands](#other-commands)**
   - [`/papi credits`](#papi-credits)
@@ -31,7 +32,7 @@ These commands are used to parse placeholders into their respective values. Usef
 ### eCloud Commands
 These commands all start with `/papi ecloud` and are used for things related about the [[Expansion Cloud]].
 
-- #### `/papi ecloud`
+- #### `/papi ecloud download`
   **Description**:  
   Allows you to download an expansion from the eCloud
   
@@ -41,6 +42,15 @@ These commands all start with `/papi ecloud` and are used for things related abo
   **Example**:  
   ```
   /papi ecloud download Example
+  ```
+
+- #### `/papi ecloud forceupdate`
+  **Description**:  
+  Allows you to force update the cache
+  
+  **Example**:  
+  ```
+  /papi ecloud forceupdate
   ```
 
 ----
