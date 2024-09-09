@@ -2,7 +2,7 @@ Here are frequently asked questions about stuff related to PlaceholderAPI.
 
 ## What is an Expansion?
 An expansion (aka PlaceholderExpansion) usualy refers to a separate dll file that is added to PlaceholderAPI's `expansion` folder to add extra placeholders to use in other plugins.  
-External PlaceholderExpansions are downloaded from PlaceholderAPI's eCloud through the [[`/papi ecloud <expansion>`|Commands#papi-ecloud-download]] command.
+External PlaceholderExpansions are downloaded from PlaceholderAPI's eCloud through the [[`/papi ecloud download <expansion>`|Commands#papi-ecloud-download]] command.
 
 Some plugins may provide their PlaceholderExpansion directly without any external dll file being used.
 
@@ -27,11 +27,11 @@ When a plugin or `/papi parse me %placeholder%` only returns the placeholder its
   If an expansion depends on a plugin, make sure you have the plugin installed and that it is enabled.
 
 ## I can't download the expansion
-Make sure, that the connection to the github file isn't blocked by a firewall or similar.  
+Make sure, that the connection to the website isn't blocked by a firewall or similar.  
 Next step would be to check if the expansion actually exists on the cloud. Not all plugins provide their placeholders through a separate jar on the cloud. Some have them build in and register them on startup.
 
 
-If both checks failed, go to the cloud-page and download the jar manually. Put it then in the `expansions` folder of PlaceholderAPI (`.config/EXILED/plugins/Expansions`).  
+If both checks failed, go to the cloud-page and download the dll manually. Put it then in the `expansions` folder of PlaceholderAPI (`.config/EXILED/plugins/Expansions`).  
 
 ## How can other plugins use my placeholders with PlaceholderAPI?
 A tutorial can be found [[here|Hook into PlaceholderAPI]]!
