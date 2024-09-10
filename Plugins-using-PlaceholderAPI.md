@@ -69,7 +69,7 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 
 - **[HintServiceMeow](https://github.com/MeowServer/HintServiceMeow)**
   - [x] Supports placeholders.
-  - [x] Expansion adds supports to placeholders. [**[[Link|Placeholders#MEOW]]**]
+  - [x] Expansion adds supports to placeholders. [**[[Link|https://papi-website.vercel.app/expansions/Meow]]**]
   - [ ] Provides own placeholders.
 
 ----
@@ -89,7 +89,7 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 
 - **[RueI](https://github.com/LolaLollipop/RueI)**
   - [x] Supports placeholders.
-  - [x] Expansion adds supports to placeholders. [**[[Link|Placeholders#RUEI]]**]
+  - [x] Expansion adds supports to placeholders. [**[[Link|https://papi-website.vercel.app/expansions/RueI]]**]
   - [ ] Provides own placeholders.
 
 ----
@@ -102,7 +102,7 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 ## U
 - **[UCR - UncomplicatedCustomRoles](https://github.com/UncomplicatedCustomServer/UncomplicatedCustomRoles/)**
   - [ ] Supports placeholders.
-  - [x] Provides own placeholders. [**[[Link|Placeholders#UCR]]**]
+  - [x] Provides own placeholders. [**[[Link|https://papi-website.vercel.app/expansions/UCR]]**]
 
 ----
 ## V
