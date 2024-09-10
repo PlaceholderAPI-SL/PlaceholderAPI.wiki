@@ -28,5 +28,5 @@ This is the simplest method as it requires the least effort. Run the following c
 ### Download manually
 To manually add an expansion:
 
-1.Upload the .dll file to the `/.config/EXILED/Plugins/Expansions` folder (make sure to delete any existing .dll file for the expansion if it's already there).
-2.Restart your server.
+1. Upload the .dll file to the `/.config/EXILED/Plugins/Expansions` folder (make sure to delete any existing .dll file for the expansion if it's already there).
+2. Restart your server.
