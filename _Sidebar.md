@@ -13,7 +13,7 @@
   - [[Without an external plugin|PlaceholderExpansion#without-a-plugin]]
   - [[With an external Plugin (Separate Jar)|PlaceholderExpansion#with-a-plugin-external-jar]]
   - [[With an external Plugin (Internal class)|PlaceholderExpansion#with-a-plugin-internal-class]]
-  - [[Relational Placeholders|PlaceholderExpansion#relational-placeholders]]
+  - [[Relational Placeholders (NEXT UPDATE)|PlaceholderExpansion#relational-placeholders]]
 - [[Setting placeholders in your plugin|Hook-into-PlaceholderAPI#setting-placeholders-in-your-plugin]]
 
 ### Other
