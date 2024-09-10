@@ -8,8 +8,8 @@ Before you can use placeholders should you check a few things first.
 ### Plugin supports PlaceholderAPI
 The first and most important thing is, to find out if the plugin you want to use placeholders in is actually supporting PlaceholderAPI.  
 
-One way to check, if a Plugin is supporing PlaceholderAPI, is to check the [[Plugins using PlaceholderAPI]] page.  
-If the plugin is listed and if the `Supports placeholders` text has a check, does it mean that PlaceholderAPI support is available.
+One way to check, if a Plugin is supporing PlaceholderAPI, is to check the [[website|https://papi-website.vercel.app/]] page.  
+If the plugin is listed, it mean that PlaceholderAPI support is available.
 
 If the plugin isn't listed, can you usually check its plugin page, or any other source of information, such as a wiki, for clues on if PlaceholderAPI is supported.
 
