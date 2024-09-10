@@ -14,7 +14,7 @@ If the plugin is listed, it mean that PlaceholderAPI support is available.
 If the plugin isn't listed, can you usually check its plugin page, or any other source of information, such as a wiki, for clues on if PlaceholderAPI is supported.
 
 ### Proper Internet connection
-PlaceholderAPI connects towards an eCloud located under https://github.com/PlaceholderAPI-SL/ECloud/blob/main/data.yml to retrieve information about placeholder expansions, but also to download said expansions from it.  
+PlaceholderAPI connects towards an eCloud located under https://papi-website.vercel.app/ to retrieve information about placeholder expansions, but also to download said expansions from it.  
 Make sure that your server is allowing external connections to the above URL. If it doesn't, and you're using a host, contact their support and ask them to whitelist this URL.
 
 ## Download/Get Expansion
