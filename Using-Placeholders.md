@@ -21,10 +21,10 @@ Make sure that your server is allowing external connections to the above URL. If
 The way PlaceholderAPI's system works, allows a Placeholder Expansion and its corresponding placeholders to either be included within a plugin (If placeholder requires said plugin) or to be available as a separate dlls file on the eCloud of PlaceholderAPI.  
 Depending on what type you have, will you need to do some extra steps to use the placeholder from the Placeholder Expansion.
 
-One way to find out, if an Expansion is included or separate, is to check the [[Placeholders]] page for any entry of it.  
-If it exists on the page, can you check, if the line right after the title says `NO DOWNLOAD COMMAND` or `/papi ecloud ...` (i.e. `/papi ecloud X`).
+One way to find out, if an Expansion is included or separate, is to check the [[website|https://papi-website.vercel.app/]] page for any entry of it.  
+If it exists on the page, can you check, if the badge is a box or a shield.
 
-If the line says the former, does it mean, the expansion is part of the plugin and doesn't need any extra steps to be active (Unless the plugin author mentions otherwise).  
+If the it has the former badge, it means, the expansion is part of the plugin and doesn't need any extra steps to be active (Unless the plugin author mentions otherwise).  
 In the case of the later, will you need to download the expansion from the eCloud. Simply copy the command and execute it either in the console, or in-game.
 
 ## Use Expansion
