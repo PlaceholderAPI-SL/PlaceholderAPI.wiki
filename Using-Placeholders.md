@@ -1,32 +1,28 @@
-This page is intended for server owners or server staff who want to learn how to use placeholders in a plugin.
+This page is for server owners or staff looking to learn how to use placeholders in a plugin.
 
-If you're a developer and would like to learn how to provide placeholders or support placeholders from other plugins in your own, check out [[Hook into PlaceholderAPI]].
+If you're a developer interested in adding placeholder support to your own plugin or using placeholders from other plugins, check out [[Hook into PlaceholderAPI]].
 
 ## Prerequisites
-Before you can use placeholders should you check a few things first.
+Before using placeholders, make sure to check a few things first.
 
 ### Plugin supports PlaceholderAPI
-The first and most important thing is, to find out if the plugin you want to use placeholders in is actually supporting PlaceholderAPI.  
+The first and most important step is to confirm if the plugin you want to use placeholders with actually supports PlaceholderAPI.
 
-One way to check, if a Plugin is supporing PlaceholderAPI, is to check the [[website|https://papi-website.vercel.app/]] page.  
-If the plugin is listed, it mean that PlaceholderAPI support is available.
+One way to verify this is by visiting the [[website|https://papi-website.vercel.app/]].
+If the plugin is listed there, it means PlaceholderAPI support is available.
 
-If the plugin isn't listed, can you usually check its plugin page, or any other source of information, such as a wiki, for clues on if PlaceholderAPI is supported.
+If the plugin isn’t listed, you can usually check its plugin page, wiki, or other information sources to see if PlaceholderAPI is supported.
 
 ### Proper Internet connection
 PlaceholderAPI connects towards an eCloud located under https://papi-website.vercel.app/ to retrieve information about placeholder expansions, but also to download said expansions from it.  
 Make sure that your server is allowing external connections to the above URL. If it doesn't, and you're using a host, contact their support and ask them to whitelist this URL.
 
 ## Download/Get Expansion
-The way PlaceholderAPI's system works, allows a Placeholder Expansion and its corresponding placeholders to either be included within a plugin (If placeholder requires said plugin) or to be available as a separate dlls file on the eCloud of PlaceholderAPI.  
-Depending on what type you have, will you need to do some extra steps to use the placeholder from the Placeholder Expansion.
+PlaceholderAPI’s system allows placeholders to either be built directly into a plugin (if the placeholder relies on the plugin) or available separately as a downloadable .dll file from the PlaceholderAPI eCloud. Depending on which type you have, you may need to take additional steps to use the placeholder from the expansion.
 
-One way to find out, if an Expansion is included or separate, is to check the [[Plugins using PlaceholderAPI|Plugins-using-PlaceholderAPI]] page for any entry of it.  
-If it exists on the page, you can check the link provided, if the link contains a box or a shield.
-
-If the it has the former badge, it means, the expansion is part of the plugin and doesn't need any extra steps to be active (Unless the plugin author mentions otherwise).  
-In the case of the later, will you need to download the expansion from the eCloud. Simply copy the command and execute it either in the console, or in-game.
+To find out whether an expansion is included or needs to be downloaded, check the [[Plugins using PlaceholderAPI|Plugins-using-PlaceholderAPI]] page.
+If the expansion is listed, look at the provided link. If the link shows a box icon, the expansion is included with the plugin and should work automatically (unless the plugin author states otherwise).
+If it shows a shield icon, you’ll need to download the expansion from the eCloud. Just copy the command provided and run it in your server’s console or in-game.
 
 ## Use Expansion
-Using the placeholders of the Expansion is a straigh forward process.  
-Simply put the right placeholder format (i.e. `%player_name%`) inside whatever configuration option supports it. Please refer to any manuals or wikis a plugin may offer about what options support placeholders.
+Using placeholders from plugins or expansions is simple. Just place the right placeholder format (like `%player_name%`) in any setting that supports it. Check the plugin's manual or wiki to see where placeholders can be used.
