@@ -1,8 +1,8 @@
 <p align="center">
   <img src="https://i.imgur.com/BrgoX2N.png" alt="PlaceholderAPI">
 </p>  
-This wiki gives you information on how to create placeholders in your plugin that can be used in other plugins, how to use other placeholders inside your plugin, or how to make an expansion.  
-It also has a list with all available placeholders (Work in progress).
+This wiki provides guidance on how to create placeholders in your plugin that can be used by other plugins, how to use existing placeholders in your plugin, and how to develop an expansion.
+It also includes a list of all available placeholders (currently a work in progress).
 
 ### Setup
 **[[Using Placeholders]]**  
