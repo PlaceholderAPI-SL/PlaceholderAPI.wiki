@@ -30,6 +30,9 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 
 ----
 ## A
+- **[AdminTools](https://github.com/Exiled-Team/AdminTools)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [**[[Link|https://papi-website.vercel.app/expansions/AdminTools]]**]
 
 ----
 ## B
@@ -112,3 +115,6 @@ If your plugin isn't shown here and you want it to be added, contact us on disco
 
 ----
 ## X
+- **[XPSystem](https://github.com/RowpannSCP/XP)**
+  - [ ] Supports placeholders.
+  - [x] Provides own placeholders. [**[[Link|https://papi-website.vercel.app/expansions/XPSystem]]**]
